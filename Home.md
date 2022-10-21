@@ -1,12 +1,12 @@
 ## 영훈 담당
 
-### `<Title />`
+`<Title />`
 
 - 기능
     - Title - Home(워드클라우드 페이지)으로 이동
     - SearchIcon - 발의안 목로으로 이동
 
-### 단일 워드클라우드 페이지 `<WordCloudPage>`
+단일 워드클라우드 페이지 `<WordCloudPage>`
 
 - props - `setSearch` : 검색어 state를 set하는 함수를 넣어주면 됩니다.
 - **하위 컴포넌트**
@@ -20,7 +20,7 @@
         - 연도구분 `<YearSelect>`
         - 의회 기수 선택 `<AgeSelect>`
 
-### 비교 워드클라우드 페이지 `<ComparedWordCloudPage>`
+비교 워드클라우드 페이지 `<ComparedWordCloudPage>`
 
 - props - `setSearch` : 검색어 state를 set하는 함수를 넣어주면 됩니다.
 - **하위 컴포넌트**
